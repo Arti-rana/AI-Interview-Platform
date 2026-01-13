@@ -1,0 +1,19 @@
+# Dependency folders
+node_modules/
+venv/
+__pycache__/
+
+# Environment & Secrets (NEVER UPLOAD THESE)
+.env
+.DS_Store
+
+# Database & Logs
+postgres_data/
+postgres_data_new/
+*.log
+*.sqlite
+
+# Build files
+.next/
+dist/
+build/

@@ -1,0 +1,16 @@
+version: "3.8"
+services:
+  db:
+    image: postgres:13
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: mynewpassword123
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data_new:/var/lib/postgresql/data
+
+# This section creates the volume storage
+volumes:
+  postgres_data_new:
